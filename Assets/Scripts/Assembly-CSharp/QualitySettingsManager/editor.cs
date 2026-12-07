@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudServer2.ErrorCodes : MonoBehaviour
+namespace QualitySettingsManager
+{
+	public class editor : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudServer2.ErrorCodes : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

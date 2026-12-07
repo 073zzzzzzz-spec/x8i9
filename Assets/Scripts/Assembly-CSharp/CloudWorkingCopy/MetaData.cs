@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudWorkingCopy.ItemMetadata : MonoBehaviour
+namespace CloudWorkingCopy
+{
+	public class MetaData : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudWorkingCopy.ItemMetadata : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudWorkingCopy.CommitContext : MonoBehaviour
+namespace SceneViewWindowManager
+{
+	public class runtime : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudWorkingCopy.CommitContext : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

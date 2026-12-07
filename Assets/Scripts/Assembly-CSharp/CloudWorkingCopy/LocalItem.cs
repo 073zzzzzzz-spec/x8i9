@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class SceneViewWindowManager.runtime : MonoBehaviour
+namespace CloudWorkingCopy
+{
+	public class LocalItem : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class SceneViewWindowManager.runtime : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

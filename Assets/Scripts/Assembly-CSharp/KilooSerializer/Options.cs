@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudWorkingCopy.MetaData : MonoBehaviour
+namespace KilooSerializer
+{
+	public class Options : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudWorkingCopy.MetaData : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

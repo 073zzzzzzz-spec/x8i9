@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class SceneViewWindowManager.editor : MonoBehaviour
+namespace SceneViewWindowManager
+{
+	public class editor : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class SceneViewWindowManager.editor : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

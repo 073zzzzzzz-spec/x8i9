@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudServer2.Item : MonoBehaviour
+namespace CloudServer2
+{
+	public class Item : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudServer2.Item : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

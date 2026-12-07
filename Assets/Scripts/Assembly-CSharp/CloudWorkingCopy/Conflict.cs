@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudWorkingCopy.Conflict : MonoBehaviour
+namespace CloudWorkingCopy
+{
+	public class Conflict : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudWorkingCopy.Conflict : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

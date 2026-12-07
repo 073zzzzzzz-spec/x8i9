@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class CloudWorkingCopy.UpdateContext : MonoBehaviour
+namespace CloudServer2
+{
+	public class ErrorCodes : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class CloudWorkingCopy.UpdateContext : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }

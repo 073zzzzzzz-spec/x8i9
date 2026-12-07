@@ -1,6 +1,8 @@
 using UnityEngine;
 
-public class QualitySettingsManager.editor : MonoBehaviour
+namespace CloudWorkingCopy
+{
+	public class ItemMetadata : MonoBehaviour
 {
 	/*
 	Dummy class. This could have happened for several reasons:
@@ -60,4 +62,5 @@ public class QualitySettingsManager.editor : MonoBehaviour
 			* Switch: the folder containing exefs and romfs
 
 	*/
+}
 }
