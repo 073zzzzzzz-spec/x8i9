@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: e5b29847a536b0f4896609eadc5837cd
+timeCreated: 1796680231
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  name:
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Lilita
+  fontNames:
+  - Lilita
+  - Lilita One
+  - Bangla Sangam MN
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 22009b6bf5f36e24aab570e72851fe74, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:
